@@ -1,0 +1,187 @@
+{
+ "first": "2004-08-24",
+ "last": "2026-12-18",
+ "counts_99": {
+  "Fixed normal": {
+   "days": 5617,
+   "breaches": 136,
+   "expected": 56.17000000000005,
+   "range_low": 42,
+   "range_high": 71,
+   "p_value": 1.7972303194419754e-19,
+   "followed": 0.47058823529411764,
+   "by_chance": 0.11533898162311407,
+   "average_var": 0.014811673632272265,
+   "average_loss_on_breach": 0.019241567364360473
+  },
+  "Fixed historical": {
+   "days": 5617,
+   "breaches": 94,
+   "expected": 56.17000000000005,
+   "range_low": 42,
+   "range_high": 71,
+   "p_value": 4.438849726694917e-06,
+   "followed": 0.3829787234042553,
+   "by_chance": 0.08092046310921464,
+   "average_var": 0.017845716008288933,
+   "average_loss_on_breach": 0.021567441508365044
+  },
+  "EWMA normal": {
+   "days": 5617,
+   "breaches": 120,
+   "expected": 56.17000000000005,
+   "range_low": 42,
+   "range_high": 71,
+   "p_value": 1.3521487024790112e-13,
+   "followed": 0.16666666666666666,
+   "by_chance": 0.1023509709817011,
+   "average_var": 0.013489119495603653,
+   "average_loss_on_breach": 0.015544200669488568
+  },
+  "EWMA historical": {
+   "days": 5617,
+   "breaches": 64,
+   "expected": 56.17000000000005,
+   "range_low": 42,
+   "range_high": 71,
+   "p_value": 0.32494241316376826,
+   "followed": 0.109375,
+   "by_chance": 0.05568639229439443,
+   "average_var": 0.017074419514727483,
+   "average_loss_on_breach": 0.016032013074017727
+  }
+ },
+ "counts_95": {
+  "Fixed normal": {
+   "days": 5617,
+   "breaches": 273,
+   "expected": 280.85000000000025,
+   "range_low": 249,
+   "range_high": 313,
+   "p_value": 0.6580386555012229
+  },
+  "Fixed historical": {
+   "days": 5617,
+   "breaches": 306,
+   "expected": 280.85000000000025,
+   "range_low": 249,
+   "range_high": 313,
+   "p_value": 0.134141467758042
+  },
+  "EWMA normal": {
+   "days": 5617,
+   "breaches": 296,
+   "expected": 280.85000000000025,
+   "range_low": 249,
+   "range_high": 313,
+   "p_value": 0.36878052112413284
+  },
+  "EWMA historical": {
+   "days": 5617,
+   "breaches": 288,
+   "expected": 280.85000000000025,
+   "range_low": 249,
+   "range_high": 313,
+   "p_value": 0.6783174278883789
+  }
+ },
+ "excess_kurtosis": 14.76066393196949,
+ "daily_volatility": 0.0068292752599031815,
+ "worst_loss": 0.05720285998909144,
+ "worst_day": "2020-03-12",
+ "worst_in_std": 8.376124524508096,
+ "by_year": {
+  "2004": {
+   "Fixed historical": 0,
+   "EWMA historical": 0
+  },
+  "2005": {
+   "Fixed historical": 1,
+   "EWMA historical": 3
+  },
+  "2006": {
+   "Fixed historical": 3,
+   "EWMA historical": 3
+  },
+  "2007": {
+   "Fixed historical": 10,
+   "EWMA historical": 3
+  },
+  "2008": {
+   "Fixed historical": 21,
+   "EWMA historical": 2
+  },
+  "2009": {
+   "Fixed historical": 0,
+   "EWMA historical": 0
+  },
+  "2010": {
+   "Fixed historical": 0,
+   "EWMA historical": 4
+  },
+  "2011": {
+   "Fixed historical": 5,
+   "EWMA historical": 6
+  },
+  "2012": {
+   "Fixed historical": 0,
+   "EWMA historical": 2
+  },
+  "2013": {
+   "Fixed historical": 1,
+   "EWMA historical": 4
+  },
+  "2014": {
+   "Fixed historical": 4,
+   "EWMA historical": 3
+  },
+  "2015": {
+   "Fixed historical": 7,
+   "EWMA historical": 4
+  },
+  "2016": {
+   "Fixed historical": 4,
+   "EWMA historical": 2
+  },
+  "2017": {
+   "Fixed historical": 0,
+   "EWMA historical": 1
+  },
+  "2018": {
+   "Fixed historical": 8,
+   "EWMA historical": 3
+  },
+  "2019": {
+   "Fixed historical": 1,
+   "EWMA historical": 2
+  },
+  "2020": {
+   "Fixed historical": 11,
+   "EWMA historical": 6
+  },
+  "2021": {
+   "Fixed historical": 0,
+   "EWMA historical": 2
+  },
+  "2022": {
+   "Fixed historical": 8,
+   "EWMA historical": 1
+  },
+  "2023": {
+   "Fixed historical": 0,
+   "EWMA historical": 1
+  },
+  "2024": {
+   "Fixed historical": 2,
+   "EWMA historical": 6
+  },
+  "2025": {
+   "Fixed historical": 5,
+   "EWMA historical": 3
+  },
+  "2026": {
+   "Fixed historical": 3,
+   "EWMA historical": 3
+  }
+ }
+}
