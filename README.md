@@ -71,11 +71,11 @@ The same test at the 95% level, where 281 breaches are expected and 249 to 313 i
 | EWMA normal | 296 | 0.37 |
 | EWMA historical | 288 | 0.68 |
 
-All four pass. A normal curve with the right standard deviation is a decent description of a one-in-twenty day and a bad one of a one-in-a-hundred day. A model that passes at 95% has not been tested where it matters.
+All four pass the count test. It says nothing about whether the breaches bunch together. A normal curve with the right standard deviation is a decent description of a one-in-twenty day and a bad one of a one-in-a-hundred day. A model that passes at 95% has not been tested where it matters.
 
 ## What I would run
 
-EWMA historical. It is the only model of the four that passes at 99%, it needs no fitted parameters, and each part of it can be explained in a sentence. It has two costs. Its VaR moves quickly, so a trading limit tied to it tightens right after a loss, when selling is most expensive. And it still clusters slightly, at 11% against 6%.
+EWMA historical. It is the only model of the four with the right number of breaches at 99%, it needs no fitted parameters, and each part of it can be explained in a sentence. It has two costs. Its VaR moves quickly, so a trading limit tied to it tightens right after a loss, when selling is most expensive. And its breaches still bunch together: 11% are followed by another within five days, against 6% by chance. The number of breaches is right, but they are not independent of each other.
 
 ## What this does not show
 
